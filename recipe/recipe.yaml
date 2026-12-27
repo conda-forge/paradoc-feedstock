@@ -3,7 +3,7 @@ schema_version: 1
 context:
   python_min: "3.10"
   name: paradoc
-  version: "0.14.2"
+  version: "0.14.4"
 
 package:
   name: ${{ name }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://github.com/Krande/paradoc/archive/v${{ version }}.tar.gz
-  sha256: d1cf6bf081a550f68fc6fca171d7caa0d42a38a9eaddbfb4bae9ff412d4a61a9
+  sha256: e47db63098c0873bedc183693550a9d08518c3bcb1553bc6a674f485b532578c
 
 build:
   number: 0
